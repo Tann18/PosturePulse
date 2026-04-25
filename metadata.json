@@ -1,0 +1,5 @@
+{
+  "name": "PosturePulse",
+  "description": "Real-time posture and ergonomics coach using AI pose estimation to keep you healthy while you work.",
+  "requestFramePermissions": ["camera"]
+}
